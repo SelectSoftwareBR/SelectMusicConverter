@@ -1,3 +1,5 @@
+<p align="center"><img src="assets/select.svg" width="96" alt="Select Music Converter"></p>
+
 # 🎵 Select Music Converter
 
 **SelectSoftwareBR | Select Informática**
