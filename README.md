@@ -10,6 +10,10 @@ Conversor multimídia para Windows 10 e 11 (64 bits), com biblioteca local, repr
 ![Versão](https://img.shields.io/badge/Versão-1.0%20RC1-blue)
 ![Status](https://img.shields.io/badge/Status-Pré--lançamento-orange)
 
+## Em desenvolvimento: V1.1 — Smart Update Edition
+
+Versão de teste de 10/12/2026: atualização independente do motor yt-dlp com SHA-256 e restauração, monitoramento informativo de repositórios e fallback de resolução MP4/preview pública do Threads. 50 testes automatizados locais passaram. Validação de downloads reais, atualização real do motor e compilação Windows pendentes; a RC1 permanece como base de referência.
+
 ## Download
 
 [Consulte as Releases oficiais](https://github.com/SelectSoftwareBR/SelectMusicConverter/releases).
@@ -31,8 +35,8 @@ O instalador da edição corrigida ainda será publicado. Não há download ofic
 | Plataforma | Situação |
 |---|---|
 | Facebook | Testado no Windows |
-| Instagram | Testado no Windows |
-| Threads | Testado em versões anteriores; correção de links /media pendente de validação real |
+| Instagram | Funcionou em testes anteriores; falha recente reportada, V1.1 em validação |
+| Threads | Funcionou em testes anteriores; falha recente reportada, V1.1 em validação |
 | YouTube | Testado no Windows |
 | TikTok | Testado no Windows |
 | X, Pinterest, Reddit, Telegram, Vimeo, Twitch, LinkedIn, Snapchat, Dailymotion | Integrações ainda não homologadas |
