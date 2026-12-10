@@ -12,7 +12,7 @@ Conversor multimídia para Windows 10 e 11 (64 bits), com biblioteca local, repr
 
 ## Em desenvolvimento: V1.1 — Smart Update Edition
 
-Versão de teste de 10/12/2026: atualização independente do motor yt-dlp com SHA-256 e restauração, monitoramento informativo de repositórios e fallback de resolução MP4/preview pública do Threads. 50 testes automatizados locais passaram. Validação de downloads reais, atualização real do motor e compilação Windows pendentes; a RC1 permanece como base de referência.
+Versão de teste de 10/12/2026: atualização independente do motor yt-dlp com SHA-256 e restauração, monitoramento informativo de repositórios e fallback de resolução MP4/preview pública do Threads. 51 testes automatizados locais passaram. Validação de downloads reais, atualização real do motor e compilação Windows pendentes; a RC1 permanece como base de referência.
 
 ## Download
 

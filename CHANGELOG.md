@@ -1,11 +1,11 @@
 # Histórico de versões
 
 ## V1.1 — Smart Update Edition — 10/12/2026 (TESTE)
-- Atualização independente do yt-dlp, com verificação SHA-256 do wheel oficial, teste de importação e restauração do motor.
+- Atualização independente do yt-dlp, com verificação SHA-256 do wheel oficial, normalização das versões do PyPI, teste de importação e restauração do motor.
 - Consulta ao GitHub de referência e releases Select; sem instalar código TypeScript nem o aplicativo automaticamente.
 - Fallback MP4 por redução local quando o limite escolhido não está disponível.
 - Fallback Threads para a página pública quando a prévia não contém vídeo ou retorna 404/410.
-- 50 testes locais aprovados; validação de rede e instalador Windows pendentes.
+- 51 testes locais aprovados; validação de rede e instalador Windows pendentes.
 
 ## V1.0 RC1 — 07/12/2026 (base de referência)
 - Correção dos scripts de instalação e compilação, incluindo a verificação de espaço.
